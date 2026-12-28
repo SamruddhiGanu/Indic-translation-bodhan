@@ -1,0 +1,9 @@
+indic-translate/ 
+__pycache__/ 
+*.pyc 
+.venv/ 
+venv/ 
+.env 
+output/ 
+logs/ 
+metrics/ 
